@@ -1,0 +1,28 @@
+{
+  "format_version": 1,
+  "version": 4,
+  "fields": {
+    "sounds": {
+      "type": "boolean",
+      "label": "Sounds",
+      "description": "A soft sound as each part of a breath begins, so you can close your eyes.",
+      "default": true
+    },
+    "seconds": {
+      "type": "boolean",
+      "label": "Show seconds",
+      "description": "Show the seconds each part of a breath has left.",
+      "default": true
+    },
+    "tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "options": [
+        { "value": "once", "label": "Once" },
+        { "value": "always", "label": "Always" }
+      ],
+      "default": "once"
+    }
+  }
+}

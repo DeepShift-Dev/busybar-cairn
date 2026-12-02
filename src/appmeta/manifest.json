@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.deepshift-dev.breathe",
+  "name": "Cairn",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "Guided breathing: a glow around the display swells as you breathe in and thins as you breathe out.",
+  "author": "DeepShift-Dev",
+  "heap_size_kib": 160
+}

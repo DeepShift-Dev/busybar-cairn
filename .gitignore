@@ -1,0 +1,32 @@
+node_modules
+dist
+*.log
+
+# Yarn 2+ install state, rebuilt on every install
+.yarn/install-state.gz
+
+# Vite reads these, and they tend to hold secrets
+.env
+.env.*
+
+# Editor and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.sw?
+
+# Python's cache, made when one tool imports another
+__pycache__/
+
+# Working notes, not for the public repository
+NOTES.md
+SPEC.md
+notes/
+
+# Publishing
+.busy/
+submission/
+._*
+Thumbs.db
+desktop.ini
